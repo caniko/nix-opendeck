@@ -1,0 +1,7 @@
+[ci]
+provider = "actions"
+platform = "github"
+runtime = "nix"
+
+[ci.nix_system_runners]
+x86_64-linux = "ubuntu-24.04"
