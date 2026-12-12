@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="nix-opendeck">
+  <rect width="64" height="64" rx="14" fill="#242145"/>
+  <path d="M10 15h44v30l-7 6H10z" fill="none" stroke="#D4BDFF" stroke-width="5" stroke-linejoin="round"/>
+  <path fill="#FCA8DB" d="M17 22h8v8h-8zm12 0h8v8h-8zm-12 12h8v8h-8zm12 0h8v8h-8z"/>
+  <path d="M45 24v17m-3-13h6" fill="none" stroke="#D4BDFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
